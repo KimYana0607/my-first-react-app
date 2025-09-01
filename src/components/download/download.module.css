@@ -1,0 +1,56 @@
+.soWhat{
+    width: 787px;
+    font-weight: 700;
+    font-size: 66px;
+    letter-spacing: 0em;
+    color: #5d534a;
+    text-align: left;
+}
+
+.downloadFree{
+    /*padding-left: 107px;*/
+    text-align: left;
+    padding-top: 48px;
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 135%;
+    letter-spacing: 0.01em;
+    color: rgba(135, 137, 135, 0.5);
+}
+
+.downloadImages {
+    padding-top: 32px;
+    display: flex;
+    gap: 32px;
+}
+
+.googlePlay{
+    /*padding-left: 107px;*/
+    /*padding-top: 32px;*/
+    width: 272px;
+    height: 87px;
+}
+
+.appStore{
+    /*padding-left: 32px;*/
+    /*padding-top: 32px;*/
+    width: 266px;
+    height: 85px;
+}
+
+.phone{
+    /*left: 632px;*/
+    right: 0;
+    top: 220px;
+    position: absolute;
+    /*width: 30px;*/
+    width: 1087px;
+}
+
+.downloadFlex{
+    padding-top: 347px;
+    padding-left: 107px;
+    width: 100%;
+    position: relative;
+    display: flex;
+}

@@ -1,0 +1,38 @@
+.featuredProperties{
+    padding-top: 16px;
+    font-weight: 700;
+    font-size: 72px;
+    letter-spacing: 0;
+    text-align: center;
+    color: #5d534a;
+}
+
+.featuredText {
+    padding-top: 38px;
+    font-weight: 400;
+    font-size: 28px;
+    letter-spacing: 0.01em;
+    text-align: center;
+    color: #5d534a;
+}
+
+.imgContainer {
+    padding: 92px 20px 0 20px;
+    display: flex;
+    gap: 52px;
+    justify-content: space-evenly;
+}
+
+.cozyImg {
+    width: 400px;
+    height: 575px;
+}
+
+.imgDescription {
+    padding-top: 30px;
+    font-weight: 700;
+    font-size: 36px;
+    letter-spacing: 0;
+    color: #878987;
+}
+
